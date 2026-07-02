@@ -1,0 +1,5 @@
+Python is a high-level programming language.
+
+Machine Learning enables computers to learn from data.
+
+Ollama allows running Large Language Models locally.
